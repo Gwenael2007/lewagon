@@ -1,0 +1,7 @@
+/* Prêt au cas où tu voudrais rajouter un avatar */
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
